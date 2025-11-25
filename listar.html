@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Listar Estudiantes</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+<div class="nav-container">
+    <h2>Sistema de Información de Estudiantes</h2>
+    <div class="nav-tabs">
+        <a href="crear.html">Crear estudiante</a>
+        <a href="listar.html" class="active">Listar estudiantes</a>
+        <a href="eliminar.html">Eliminar estudiante</a>
+    </div>
+</div>
+
+<div class="content-box">
+
+    <h3>Estudiantes registrados</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombres</th>
+                <th>Apellidos</th>
+                <th>Edad</th>
+                <th>Carrera</th>
+                <th>Estrato</th>
+            </tr>
+        </thead>
+        <tbody id="tabla-estudiantes"></tbody>
+    </table>
+
+</div>
+
+</body>
+</html>
